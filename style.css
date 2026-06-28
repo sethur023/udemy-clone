@@ -16,6 +16,10 @@ body {
     border-bottom: solid black 1px;
     gap: 10px;
     align-items: center;
+    position:sticky;
+    top: 0%;
+    background-color: whitesmoke;
+    z-index: 1;
 }
 
 .navbar__S1__Title {
@@ -36,6 +40,7 @@ body {
     border: none;
     width: 100%;
     font-size: 16px;
+    background-color: transparent;
 
 }
 
@@ -49,6 +54,23 @@ body {
     align-items: center;
 }
 
+.Mylearning{
+    position: relative;
+    cursor: pointer;
+}
+.Mylearning__popup{
+    position: absolute;
+    padding: 20px;
+    border:solid black 1px;
+    background-color: white;
+    top: 150%;
+    right: 0%;
+    width: 100%;
+    display: none;
+}
+.Mylearning:hover .Mylearning__popup{
+    display:block;
+}
 .categories {
     display: flex;
     justify-content: space-around;
@@ -64,8 +86,25 @@ body {
     color: whitesmoke;
 }
 
+.salesimage{
+    position: relative;
+}
+
 .salesimage img {
     width: 100%;
+}
+
+.salesimage__offer{
+    border: solid black 2px;
+    color: black;
+    background-color: white;
+    padding: 2%;
+    width: 30%;
+    position: absolute;
+   top: 15%;
+   left: 10%;
+    
+
 }
 
 .recommended {
