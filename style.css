@@ -16,7 +16,7 @@ body {
     border-bottom: solid black 1px;
     gap: 10px;
     align-items: center;
-    position:sticky;
+    position: sticky;
     top: 0%;
     background-color: whitesmoke;
     z-index: 1;
@@ -54,23 +54,28 @@ body {
     align-items: center;
 }
 
-.Mylearning{
+
+
+.Mylearning {
     position: relative;
     cursor: pointer;
 }
-.Mylearning__popup{
+
+.Mylearning__popup {
     position: absolute;
     padding: 20px;
-    border:solid black 1px;
+    border: solid black 1px;
     background-color: white;
     top: 150%;
     right: 0%;
     width: 100%;
     display: none;
 }
-.Mylearning:hover .Mylearning__popup{
-    display:block;
+
+.Mylearning:hover .Mylearning__popup {
+    display: block;
 }
+
 .categories {
     display: flex;
     justify-content: space-around;
@@ -84,9 +89,19 @@ body {
     border-radius: 30px;
     padding: 10px;
     color: whitesmoke;
+    border: solid purple 1px;
+    cursor: pointer;
 }
 
-.salesimage{
+.categories p:hover {
+    transition-duration: 1s;
+    background-color: transparent;
+    border: solid purple 1px;
+    color: black;
+
+}
+
+.salesimage {
     position: relative;
 }
 
@@ -94,17 +109,31 @@ body {
     width: 100%;
 }
 
-.salesimage__offer{
+.salesimage__offer {
     border: solid black 2px;
     color: black;
     background-color: white;
     padding: 2%;
     width: 30%;
     position: absolute;
-   top: 15%;
-   left: 10%;
-    
+    top: 15%;
+    left: 10%;
+    animation-name: zoom;
+    animation-duration: 2s;
+    opacity: 0;
+    animation-fill-mode: forwards;
+}
 
+@keyframes zoom {
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
 }
 
 .recommended {
