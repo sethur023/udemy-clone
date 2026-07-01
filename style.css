@@ -54,6 +54,10 @@ body {
     align-items: center;
 }
 
+.navbar__S4{
+    display:none;
+}
+
 
 
 .Mylearning {
@@ -149,7 +153,9 @@ body {
 
 .recommended__coursecard {
 
-    width: 250px;
+    flex-grow: 1;
+    flex-basis: 20%;
+    margin: 5px;
 }
 
 .recommended__coursecard img {
@@ -216,3 +222,29 @@ body {
     margin: 20px;
 
 }
+
+/* Media queries */
+@media screen and (max-width:800px){
+
+    body{
+    font-size: 10px;
+}
+}
+@media screen and (max-width:600px){
+   .recommended__coursecard  {flex-basis:40%}
+   .categories{
+    display: none;
+   }
+   .navbar__S2,.navbar__S3{
+    display:none
+
+  
+   }
+
+     .navbar__S4{
+        display: block;
+    }
+    
+    
+}
+
